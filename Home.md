@@ -1,4 +1,4 @@
-Willkommen zum Wiki der Website von UA-Deutschland!
+Willkommen auf dem Wiki der Website von UA-Deutschland!
 
 - [[Zielgruppen]]
 
