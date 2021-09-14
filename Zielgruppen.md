@@ -42,3 +42,34 @@ Die Zielgruppe neigt dazu, ungern in Kontakt zu gehen. Wir legen die Schwelle mi
 Die Zielgruppe neigt dazu Dinge nicht zu beenden. Wir ermutigen die Nutzer/-innen Outreachcalls zu machen und Meetings zu besuchen, anstatt das Programm aufzugeben, und bieten Möglichkeiten auf der Website dies möglichst schnell zu tun.
 
 #### 12. Stabilitäts-Langeweile
+
+### Oldtimer oder Newcomer?
+Die Bedürfnisse der Hauptzielgruppenmitglieder und ihre Fragen können sich im Laufe der Programmzugehörigkeit ändern. 
+
+#### Newcomer (ganz neu, an 1–6 Meetings teilgenommen)
+- Was ist Underearning?
+- Bin ich betroffen?
+- Wie funktioniert UA?
+- Wie kann ich mitmachen?
+- Wie kann ich mich in ein Meeting einwählen?
+- Wo finde ich Meetings?
+- Kann ich UA in mein alltägliches Leben integrieren? Neben der Arbeit und meinen anderen Verpflichtungen?
+
+#### Newcomer (Wiederkehrer, weniger als 1 Jahr im Programm)
+- Was sind die Tools? Und wie kann ich sie anwenden
+- Wie finde ich einen Sponsor?
+- Wie finde ich einen Actionpartner?
+- Wie funktionieren Actionmeetings?
+- Wo kann ich Spenden?
+- Wie komme ich in Kontakt mit anderen UA-Mitgliedern?
+- Schritte, Traditionen, Symptome, Tools etc. nachlesen, z. B. wenn man in Meetings vorlesen muss
+- Meetings finden
+- Materialien, Literatur finden
+- Wie kann ich einen Service übernehmen?
+
+#### Oldtimer
+- Schritte, Traditionen, Symptome, Tools etc. nachlesen, z. B. wenn man in Meetings vorlesen muss
+- Meetings finden
+- Materialien, Literatur finden
+- Wo kann ich Spenden?
+- Wie kann ich einen Service übernehmen?
