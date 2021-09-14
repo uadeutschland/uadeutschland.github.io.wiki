@@ -5,7 +5,7 @@
 3. Therapeuten/-innen und Angehörige, die sich interessieren
 
 ## 1. Deutschsprachige Unterverdiener/-innen (Hauptzielgruppe)
-- Breites Spektrum, was Alter und Lebensumstände angeht. 
+- Breites Spektrum, was Alter, Geschlecht und Lebensumstände angeht. 
 - Nicht alle Teilnehmer sind technisch versiert. 
 
 ### Symptome von Unterverdienern
