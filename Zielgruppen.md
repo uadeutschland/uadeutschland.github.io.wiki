@@ -81,6 +81,6 @@ Diese Zielgruppe profitiert von einer englischen Übersetzung der Websiteinhalte
 - Was ist Underearning?
 - Was ist UA?
 - Wie funktioniert UA?
-– Wo finde ich einen Ansprechpartner?
-– Infomaterial zum Downloaden
-– UA-Pamphlet, Flyer oder Kärtchen zum Auslegen in den Praxisräumen
+- Wo finde ich einen Ansprechpartner?
+- Infomaterial zum Downloaden
+- UA-Pamphlet, Flyer oder Kärtchen zum Auslegen in den Praxisräumen
