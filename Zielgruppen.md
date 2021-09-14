@@ -76,3 +76,11 @@ Die Bedürfnisse der Hauptzielgruppenmitglieder und ihre Fragen können sich im 
 
 ## 2. Internationale Unterverdiener/-innen, die in Deutschland leben
 Diese Zielgruppe profitiert von einer englischen Übersetzung der Websiteinhalte.
+
+## 3. Therapeuten/-innen und Angehörige, die sich interessieren
+- Was ist Underearning?
+- Was ist UA?
+- Wie funktioniert UA?
+– Wo finde ich einen Ansprechpartner?
+– Infomaterial zum Downloaden
+– UA-Pamphlet, Flyer oder Kärtchen zum Auslegen in den Praxisräumen
