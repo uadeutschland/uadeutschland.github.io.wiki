@@ -73,3 +73,6 @@ Die Bedürfnisse der Hauptzielgruppenmitglieder und ihre Fragen können sich im 
 - Materialien, Literatur finden
 - Wo kann ich Spenden?
 - Wie kann ich einen Service übernehmen?
+
+## 2. Internationale Unterverdiener/-innen, die in Deutschland leben
+Diese Zielgruppe profitiert von einer englischen Übersetzung der Websiteinhalte.
