@@ -48,6 +48,7 @@ Die Bedürfnisse der Hauptzielgruppenmitglieder und ihre Fragen können sich im 
 
 #### Newcomer (ganz neu, an 1–6 Meetings teilgenommen)
 - Was ist Underearning?
+- Was ist UA? Wo kommt es her?
 - Bin ich betroffen?
 - Wie funktioniert UA?
 - Wie kann ich mitmachen?
@@ -77,10 +78,11 @@ Die Bedürfnisse der Hauptzielgruppenmitglieder und ihre Fragen können sich im 
 ## 2. Internationale Unterverdiener/-innen, die in Deutschland leben
 Diese Zielgruppe profitiert von einer englischen Übersetzung der Websiteinhalte.
 
-## 3. Therapeuten/-innen und Angehörige, die sich interessieren
+## 3. Therapeuten/-innen, Beratungsstellen, Presse und Angehörige, die sich interessieren
 - Was ist Underearning?
-- Was ist UA?
+- Was ist UA? Wo kommt es her?
 - Wie funktioniert UA?
 - Wo finde ich einen Ansprechpartner?
 - Infomaterial zum Downloaden
 - UA-Pamphlet, Flyer oder Kärtchen zum Auslegen in den Praxisräumen
+– Gibt es einen Öffentlichkeitsdienst und wie erreiche ich ihn?
